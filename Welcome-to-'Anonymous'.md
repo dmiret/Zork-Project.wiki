@@ -11,9 +11,9 @@ The levels are as follows:
 Once you collect all 4 keys in your inventory, you will need to use them for the final challenge. 
 
 Here are the basic guideline rules:
-- PURPOSE: recover your memory (because that's sorta important) and beat this game
-- There will be command hints in quotes, like this: \*HINT*\, which you should use
-- You will have to enter commands into the game to control your actions. Here are some starter commands:
+    PURPOSE: recover your memory (because that's sorta important) and beat this game
+    There will be command hints in quotes, like this: \*HINT*\, which you should use
+    You will have to enter commands into the game to control your actions. Here are some starter commands:
 		- to view all commands, enter: \'commandlist\'
 		- to take and drop items, simply enter: \'take\' or \'drop\' respectively
 		- to see what is in your inventory, enter: \'inventory\'
