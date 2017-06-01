@@ -1,6 +1,6 @@
 # **Welcome to Level 2: Sea World!**
 
-This is the world (consisting of 30 rooms) that follows the Level 1: Air World. You may use the 'up' (U) and 'down' (D) commands for directions in this world. 
+This is the world (consisting of 30 rooms) that follows the Level 1: Air World. You may use the 'up' (U) and 'down' (D) commands for directions in this world. The purpose of this world is to travel through the sea, clear obstacles, find the second key, recollect some memories, and get out of this world. Preferably in one piece. 
 
 In this world, you begin by waking up in a PITCH BLACK CAVE. You can't see anything. You fall into a hole on the cave floor and plummet into the sea. You first enter the WATER SURFACE, where there are boring grey storms. You go 'down' below the water surface, UNDER THE SEA. You go dive 'down' once more and touch the bottom of the exotic and colourful CORAL REEF. 
 
@@ -13,6 +13,12 @@ You go 'down' and 'down', deeper into the sea. To the 'west', there is a glowing
 Head 'east' after, following the luminous rocks to the ABYSS CAVE ENTRANCE. There, you will see a KEYPAD. A code is needed. You have gathered sufficient observations over the course of your journey to crack this code. 
 
 First though, you will meet a gigantic oarfish! It is up to you how you will act in this confrontation. That big fish is scary looking. Your fate depends on this action. However, the oarfish also triggers a memory. Why do you even know it's an oarfish? 
+
+If you make the right decision, you will have the chance to enter a code. DO IT. It's the only way out of here. You gotta escape. Once the correct code is entered, the boulder blocking the ABYSS CAVE rolls aside. You enter by walking 'east'. 
+
+Inside the ABYSS CAVE, you see a mirror. You self reflect (get it? Reflect in a mirror? Ha ha). You receive a flashback about your marine obsessed best friend. Something is off... But you don't remember more. You see a faint outline of a silver key glowing in your pocket. You reach down, and take a real key out. The second key is now in your inventory!
+
+You blank out... exiting the SEA WORLD, into the LEVEL 3: EARTH WORLD. 
 
 
 
