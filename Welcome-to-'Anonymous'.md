@@ -14,12 +14,12 @@ Here are the basic guideline rules:
    * PURPOSE: recover your memory (because that's sorta important) and beat this game
    * There will be command hints in quotes, like this: \*HINT*\, which you should use
    * You will have to enter commands into the game to control your actions. Here are some starter commands:
-		- to view all commands, enter: \'commandlist\'
+		* to view all commands, enter: \'commandlist\'
 		- to take and drop items, simply enter: \'take\' or \'drop\' respectively
 		- to see what is in your inventory, enter: \'inventory\'
 		- to see the room description again, enter: \'look\'
-		- to quit the game, you may enter: \'quit\'
-                - for help, enter: \'help\'
+		- to quit the game, you may enter: 'quit'
+                - for help, enter: 'help'
                 - your directional commands are: north (N), east (E), south (S), west (W), up (U), and down (D) (You may 
                   enter 'go east', 'east', or 'e' for example. All forms of those three commands allow you to move in the 
                   same fashion
