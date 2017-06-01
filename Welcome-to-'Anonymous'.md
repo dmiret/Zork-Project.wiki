@@ -1,4 +1,4 @@
-Welcome to the Zork-Project wiki! Our game is called \'ANONYMOUS\'. 
+Welcome to the Zork-Project wiki! Our game is called 'ANONYMOUS'. 
 
 Here are the basic guideline rules:
 - purpose of this game is to get your memory back (because that\'s sorta important) and get out of this game
