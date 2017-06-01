@@ -24,7 +24,7 @@ You blank out... exiting the SEA WORLD, into the LEVEL 3: EARTH WORLD.
 
 And that's LEVEL 2: SEA WORLD's CHEAT SHEET. 
 
-Here is the map:
+Here is my ![map](https://cloud.githubusercontent.com/assets/22035129/26332557/61c5d63c-3f25-11e7-875c-39c01e232656.jpg).
 
 
 
