@@ -19,9 +19,9 @@ Here are the basic guideline rules:
 		* to see what is in your inventory, enter: \'inventory\'
 		* to see the room description again, enter: \'look\'
 		* to quit the game, you may enter: 'quit'
-                * for help, enter: 'help'
-                * your directional commands are: north (N), east (E), south (S), west (W), up (U), and down (D) (You may 
-                  enter 'go east', 'east', or 'e' for example. All forms of those three commands allow you to move in the 
-                  same fashion
+                * to seek help, enter: 'help'
+                * to move, your directional commands are: north (N), east (E), south (S), west (W), up (U), and down (D) 
+                  (You may enter 'go east', 'east', or 'e' for example. All forms of those three commands allow you to 
+                  move in the same fashion
 
 Okay, that's about it. We hope you enjoy our game!! :)
